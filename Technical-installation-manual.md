@@ -1,9 +1,24 @@
+# Technical Installation Manual
+
+## Introduction
+
+This manual provides detailed instructions for setting up and running the frontend of the application. The system is built using React with Next.js and utilizes Tailwind CSS for styling. To ensure a smooth setup, you will need to install and configure several tools and dependencies. The instructions are tailored for both Windows (using WSL) and Unix-based systems.
+
 > [!Important]
 > Clone the repository into WSL. Running the following commands in Windows might lead to problems.
 > 
 > Don't have WSL installed? Check out [How to install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 
-## Get Started With Frontend
+
+## Prerequisites
+
+Before proceeding with the installation, ensure that the following software and tools are installed:
+
+1. **Node.js (version 20.x)**
+2. **npm (version 10.x)**
+
+### Installing Prerequisites
+#### Node.js and npm
 
 #### 1. Working directory setup:
 Open a terminal in your IDE and set frontend folder as the current working directory (if you have not already done so):
@@ -56,5 +71,5 @@ npm test
 
 ### Frameworks and libraries
 > [!Note]
-> The app is already configured to work with NextUI. Other frameworks and libraries may be added as needed.
+> The app is configured to work with NextUI. Other frameworks and libraries may be added as needed.
 
